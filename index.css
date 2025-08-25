@@ -1,0 +1,63 @@
+*{
+    box-sizing: border-box;
+}
+html, body {
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #c6c6c6;
+}
+section{
+    background: #fff;
+    padding: 1rem 0;
+    margin-bottom: 1rem;
+}
+.header{
+    width: 100vw;
+    display: flex;
+    height: 6rem;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: .75rem;
+    border-bottom: solid 1px #c6c6c6;
+    background: #fff;
+
+}
+.avatar{
+    border-radius: 50%;
+}
+.post-author{
+    width: 100 vw;
+    height: 6rem;
+    padding: .75rem;
+    img{
+        float: left;
+        height: 75%;
+        border-radius: 50%;
+        margin: .25rem;
+    }
+
+}
+.post-author-container{
+    padding: .75rem;
+    p{
+        margin: 0;
+    }
+}
+.img-container{
+    img{
+        width: 100%;
+    }
+}
+.post-btn{
+    margin: .5rem;
+    height: 1.5rem;
+}
+.comment-container{
+    margin: 1rem;
+}
+.likes-count, .comment-username{
+    font-weight: bold;
+}
+
